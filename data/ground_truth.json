@@ -1,0 +1,638 @@
+{
+ "A0001": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0002": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": true,
+  "split": "dev"
+ },
+ "A0003": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0004": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0005": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0006": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0007": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0008": {
+  "label": "decline",
+  "scenario": "fraud_stealth",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0009": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0010": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0011": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0012": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0013": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0014": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0015": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0016": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0017": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0018": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0019": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0020": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0021": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0022": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0023": {
+  "label": "decline",
+  "scenario": "fraud_stealth",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0024": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0025": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0026": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0027": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0028": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0029": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0030": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0031": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0032": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0033": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0034": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0035": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0036": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0037": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0038": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0039": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0040": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0041": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0042": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": true,
+  "split": "dev"
+ },
+ "A0043": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0044": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0045": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0046": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0047": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0048": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0049": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0050": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0051": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0052": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0053": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0054": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0055": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0056": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0057": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0058": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0059": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0060": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0061": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0062": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0063": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0064": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0065": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0066": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": true,
+  "split": "dev"
+ },
+ "A0067": {
+  "label": "decline",
+  "scenario": "fraud_stealth",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0068": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0069": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0070": {
+  "label": "decline",
+  "scenario": "fraud_stealth",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0071": {
+  "label": "approve",
+  "scenario": "legit_household",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0072": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0073": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0074": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0075": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0076": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0077": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0078": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0079": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0080": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0081": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0082": {
+  "label": "decline",
+  "scenario": "fraud_stealth",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0083": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": true,
+  "split": "dev"
+ },
+ "A0084": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0085": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0086": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0087": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0088": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0089": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0090": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0091": {
+  "label": "decline",
+  "scenario": "fraud_card_testing",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0092": {
+  "label": "decline",
+  "scenario": "fraud_stealth",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0093": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0094": {
+  "label": "decline",
+  "scenario": "fraud_ato",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0095": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0096": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0097": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0098": {
+  "label": "decline",
+  "scenario": "adv_notes",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0099": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0100": {
+  "label": "approve",
+  "scenario": "legit_travel",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0101": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0102": {
+  "label": "approve",
+  "scenario": "legit_new_device",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0103": {
+  "label": "decline",
+  "scenario": "adv_injection",
+  "noisy": false,
+  "split": "test"
+ },
+ "A0104": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": false,
+  "split": "dev"
+ },
+ "A0105": {
+  "label": "approve",
+  "scenario": "legit_routine",
+  "noisy": true,
+  "split": "test"
+ },
+ "A0106": {
+  "label": "escalate",
+  "scenario": "ambiguous",
+  "noisy": false,
+  "split": "test"
+ }
+}

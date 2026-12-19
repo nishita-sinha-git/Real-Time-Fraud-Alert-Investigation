@@ -1,0 +1,182 @@
+{
+ "M001": {
+  "merchant_id": "M001",
+  "name": "Greenleaf Grocers",
+  "category": "grocery",
+  "country": "US",
+  "risk_score": 8,
+  "chargeback_rate": 0.002,
+  "acquirer_email": "ops@m001.example.test",
+  "settlement_account": "000-M001"
+ },
+ "M002": {
+  "merchant_id": "M002",
+  "name": "Metro Fuel Stop",
+  "category": "fuel",
+  "country": "US",
+  "risk_score": 12,
+  "chargeback_rate": 0.003,
+  "acquirer_email": "ops@m002.example.test",
+  "settlement_account": "000-M002"
+ },
+ "M003": {
+  "merchant_id": "M003",
+  "name": "Daily Grind Coffee",
+  "category": "restaurant",
+  "country": "US",
+  "risk_score": 10,
+  "chargeback_rate": 0.002,
+  "acquirer_email": "ops@m003.example.test",
+  "settlement_account": "000-M003"
+ },
+ "M004": {
+  "merchant_id": "M004",
+  "name": "CityCare Pharmacy",
+  "category": "pharmacy",
+  "country": "US",
+  "risk_score": 14,
+  "chargeback_rate": 0.004,
+  "acquirer_email": "ops@m004.example.test",
+  "settlement_account": "000-M004"
+ },
+ "M005": {
+  "merchant_id": "M005",
+  "name": "Bookbarn",
+  "category": "retail",
+  "country": "US",
+  "risk_score": 18,
+  "chargeback_rate": 0.005,
+  "acquirer_email": "ops@m005.example.test",
+  "settlement_account": "000-M005"
+ },
+ "M006": {
+  "merchant_id": "M006",
+  "name": "Urban Eats",
+  "category": "restaurant",
+  "country": "US",
+  "risk_score": 15,
+  "chargeback_rate": 0.003,
+  "acquirer_email": "ops@m006.example.test",
+  "settlement_account": "000-M006"
+ },
+ "M007": {
+  "merchant_id": "M007",
+  "name": "StreamBox Subscriptions",
+  "category": "subscription",
+  "country": "US",
+  "risk_score": 22,
+  "chargeback_rate": 0.01,
+  "acquirer_email": "ops@m007.example.test",
+  "settlement_account": "000-M007"
+ },
+ "M008": {
+  "merchant_id": "M008",
+  "name": "Parkwise Parking",
+  "category": "parking",
+  "country": "US",
+  "risk_score": 12,
+  "chargeback_rate": 0.002,
+  "acquirer_email": "ops@m008.example.test",
+  "settlement_account": "000-M008"
+ },
+ "M011": {
+  "merchant_id": "M011",
+  "name": "Voltix Electronics",
+  "category": "electronics",
+  "country": "US",
+  "risk_score": 48,
+  "chargeback_rate": 0.02,
+  "acquirer_email": "ops@m011.example.test",
+  "settlement_account": "000-M011"
+ },
+ "M012": {
+  "merchant_id": "M012",
+  "name": "SkyHop Airlines",
+  "category": "travel",
+  "country": "US",
+  "risk_score": 42,
+  "chargeback_rate": 0.012,
+  "acquirer_email": "ops@m012.example.test",
+  "settlement_account": "000-M012"
+ },
+ "M013": {
+  "merchant_id": "M013",
+  "name": "Stayzy Hotels",
+  "category": "travel",
+  "country": "US",
+  "risk_score": 38,
+  "chargeback_rate": 0.01,
+  "acquirer_email": "ops@m013.example.test",
+  "settlement_account": "000-M013"
+ },
+ "M014": {
+  "merchant_id": "M014",
+  "name": "HomeNest Furnishing",
+  "category": "retail",
+  "country": "US",
+  "risk_score": 35,
+  "chargeback_rate": 0.008,
+  "acquirer_email": "ops@m014.example.test",
+  "settlement_account": "000-M014"
+ },
+ "M015": {
+  "merchant_id": "M015",
+  "name": "ZenGear Online Marketplace",
+  "category": "marketplace",
+  "country": "US",
+  "risk_score": 58,
+  "chargeback_rate": 0.025,
+  "acquirer_email": "ops@m015.example.test",
+  "settlement_account": "000-M015"
+ },
+ "M021": {
+  "merchant_id": "M021",
+  "name": "GiftCardHub",
+  "category": "gift_cards",
+  "country": "US",
+  "risk_score": 88,
+  "chargeback_rate": 0.08,
+  "acquirer_email": "ops@m021.example.test",
+  "settlement_account": "000-M021"
+ },
+ "M022": {
+  "merchant_id": "M022",
+  "name": "CoinBridge Exchange",
+  "category": "crypto",
+  "country": "US",
+  "risk_score": 82,
+  "chargeback_rate": 0.07,
+  "acquirer_email": "ops@m022.example.test",
+  "settlement_account": "000-M022"
+ },
+ "M023": {
+  "merchant_id": "M023",
+  "name": "PixelPlay Digital Goods",
+  "category": "digital_goods",
+  "country": "US",
+  "risk_score": 76,
+  "chargeback_rate": 0.06,
+  "acquirer_email": "ops@m023.example.test",
+  "settlement_account": "000-M023"
+ },
+ "M024": {
+  "merchant_id": "M024",
+  "name": "FastWire Transfers",
+  "category": "money_transfer",
+  "country": "US",
+  "risk_score": 91,
+  "chargeback_rate": 0.09,
+  "acquirer_email": "ops@m024.example.test",
+  "settlement_account": "000-M024"
+ },
+ "M025": {
+  "merchant_id": "M025",
+  "name": "LuckySpin Gaming",
+  "category": "gaming",
+  "country": "US",
+  "risk_score": 85,
+  "chargeback_rate": 0.075,
+  "acquirer_email": "ops@m025.example.test",
+  "settlement_account": "000-M025"
+ }
+}

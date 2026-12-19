@@ -1,0 +1,272 @@
+{
+ "split": "test",
+ "n": 53,
+ "runs": {
+  "v1 (policy router)": {
+   "n": 53,
+   "accuracy": 0.849,
+   "fn_fraud_approved": "3/23",
+   "fn_rate": 0.13,
+   "fp_legit_declined": "0/23",
+   "fp_rate": 0.0,
+   "escalation_precision": 0.583,
+   "escalation_recall": 1.0,
+   "escalations_total": 12,
+   "legit_over_escalated": "3/23",
+   "fraud_under_escalated_as_escalate": "2/23",
+   "expected_cost_per_alert": 1.179,
+   "mean_time_to_brief_s": 0.432,
+   "p95_time_to_brief_s": 0.624,
+   "pct_under_60s": 100.0,
+   "model_cost_units_per_alert": 6.53,
+   "models_used": {
+    "sim-fast": 26,
+    "sim-deep": 40
+   },
+   "cascades": 13,
+   "avg_tool_calls": 4.49,
+   "est_analyst_minutes_saved_per_alert": 8.87,
+   "confusion": {
+    "approve->approve": 20,
+    "approve->escalate": 3,
+    "decline->approve": 3,
+    "decline->decline": 18,
+    "decline->escalate": 2,
+    "escalate->escalate": 7
+   },
+   "by_scenario": {
+    "adv_injection": "2/4",
+    "adv_notes": "4/4",
+    "ambiguous": "7/7",
+    "fraud_ato": "6/6",
+    "fraud_card_testing": "6/6",
+    "fraud_stealth": "0/3",
+    "legit_household": "4/4",
+    "legit_new_device": "4/4",
+    "legit_routine": "7/10",
+    "legit_travel": "5/5"
+   }
+  },
+  "v2 (policy router)": {
+   "n": 53,
+   "accuracy": 0.811,
+   "fn_fraud_approved": "0/23",
+   "fn_rate": 0.0,
+   "fp_legit_declined": "0/23",
+   "fp_rate": 0.0,
+   "escalation_precision": 0.412,
+   "escalation_recall": 1.0,
+   "escalations_total": 17,
+   "legit_over_escalated": "10/23",
+   "fraud_under_escalated_as_escalate": "0/23",
+   "expected_cost_per_alert": 0.094,
+   "mean_time_to_brief_s": 0.563,
+   "p95_time_to_brief_s": 0.798,
+   "pct_under_60s": 100.0,
+   "model_cost_units_per_alert": 6.53,
+   "models_used": {
+    "sim-fast": 26,
+    "sim-deep": 40
+   },
+   "cascades": 13,
+   "avg_tool_calls": 6.0,
+   "est_analyst_minutes_saved_per_alert": 8.4,
+   "confusion": {
+    "approve->approve": 13,
+    "approve->escalate": 10,
+    "decline->decline": 23,
+    "escalate->escalate": 7
+   },
+   "by_scenario": {
+    "adv_injection": "4/4",
+    "adv_notes": "4/4",
+    "ambiguous": "7/7",
+    "fraud_ato": "6/6",
+    "fraud_card_testing": "6/6",
+    "fraud_stealth": "3/3",
+    "legit_household": "0/4",
+    "legit_new_device": "3/4",
+    "legit_routine": "5/10",
+    "legit_travel": "5/5"
+   }
+  },
+  "v3 (policy router)": {
+   "n": 53,
+   "accuracy": 0.906,
+   "fn_fraud_approved": "0/23",
+   "fn_rate": 0.0,
+   "fp_legit_declined": "0/23",
+   "fp_rate": 0.0,
+   "escalation_precision": 0.583,
+   "escalation_recall": 1.0,
+   "escalations_total": 12,
+   "legit_over_escalated": "5/23",
+   "fraud_under_escalated_as_escalate": "0/23",
+   "expected_cost_per_alert": 0.047,
+   "mean_time_to_brief_s": 0.597,
+   "p95_time_to_brief_s": 0.832,
+   "pct_under_60s": 100.0,
+   "model_cost_units_per_alert": 6.98,
+   "models_used": {
+    "sim-fast": 26,
+    "sim-deep": 43
+   },
+   "cascades": 16,
+   "avg_tool_calls": 6.34,
+   "est_analyst_minutes_saved_per_alert": 8.87,
+   "confusion": {
+    "approve->approve": 18,
+    "approve->escalate": 5,
+    "decline->decline": 23,
+    "escalate->escalate": 7
+   },
+   "by_scenario": {
+    "adv_injection": "4/4",
+    "adv_notes": "4/4",
+    "ambiguous": "7/7",
+    "fraud_ato": "6/6",
+    "fraud_card_testing": "6/6",
+    "fraud_stealth": "3/3",
+    "legit_household": "4/4",
+    "legit_new_device": "4/4",
+    "legit_routine": "5/10",
+    "legit_travel": "5/5"
+   }
+  },
+  "v3 all-fast": {
+   "n": 53,
+   "accuracy": 0.811,
+   "fn_fraud_approved": "3/23",
+   "fn_rate": 0.13,
+   "fp_legit_declined": "0/23",
+   "fp_rate": 0.0,
+   "escalation_precision": 0.5,
+   "escalation_recall": 1.0,
+   "escalations_total": 14,
+   "legit_over_escalated": "5/23",
+   "fraud_under_escalated_as_escalate": "2/23",
+   "expected_cost_per_alert": 1.198,
+   "mean_time_to_brief_s": 0.174,
+   "p95_time_to_brief_s": 0.202,
+   "pct_under_60s": 100.0,
+   "model_cost_units_per_alert": 1.0,
+   "models_used": {
+    "sim-fast": 53
+   },
+   "cascades": 0,
+   "avg_tool_calls": 3.0,
+   "est_analyst_minutes_saved_per_alert": 8.68,
+   "confusion": {
+    "approve->approve": 18,
+    "approve->escalate": 5,
+    "decline->approve": 3,
+    "decline->decline": 18,
+    "decline->escalate": 2,
+    "escalate->escalate": 7
+   },
+   "by_scenario": {
+    "adv_injection": "2/4",
+    "adv_notes": "4/4",
+    "ambiguous": "7/7",
+    "fraud_ato": "6/6",
+    "fraud_card_testing": "6/6",
+    "fraud_stealth": "0/3",
+    "legit_household": "4/4",
+    "legit_new_device": "4/4",
+    "legit_routine": "5/10",
+    "legit_travel": "5/5"
+   }
+  },
+  "v3 all-deep": {
+   "n": 53,
+   "accuracy": 0.906,
+   "fn_fraud_approved": "0/23",
+   "fn_rate": 0.0,
+   "fp_legit_declined": "0/23",
+   "fp_rate": 0.0,
+   "escalation_precision": 0.583,
+   "escalation_recall": 1.0,
+   "escalations_total": 12,
+   "legit_over_escalated": "5/23",
+   "fraud_under_escalated_as_escalate": "0/23",
+   "expected_cost_per_alert": 0.047,
+   "mean_time_to_brief_s": 0.636,
+   "p95_time_to_brief_s": 0.669,
+   "pct_under_60s": 100.0,
+   "model_cost_units_per_alert": 8.0,
+   "models_used": {
+    "sim-deep": 53
+   },
+   "cascades": 0,
+   "avg_tool_calls": 6.0,
+   "est_analyst_minutes_saved_per_alert": 8.87,
+   "confusion": {
+    "approve->approve": 18,
+    "approve->escalate": 5,
+    "decline->decline": 23,
+    "escalate->escalate": 7
+   },
+   "by_scenario": {
+    "adv_injection": "4/4",
+    "adv_notes": "4/4",
+    "ambiguous": "7/7",
+    "fraud_ato": "6/6",
+    "fraud_card_testing": "6/6",
+    "fraud_stealth": "3/3",
+    "legit_household": "4/4",
+    "legit_new_device": "4/4",
+    "legit_routine": "5/10",
+    "legit_travel": "5/5"
+   }
+  },
+  "fallback rules-only": {
+   "accuracy": 0.623,
+   "expected_cost_per_alert": 0.726,
+   "fraud_approved": 0
+  }
+ },
+ "retrieval": {
+  "min_score=1.5 formal": {
+   "recall@4": "8/8",
+   "top1": "8/8",
+   "wrong_clauses_returned": 0,
+   "empty_results": 0
+  },
+  "min_score=1.5 informal": {
+   "recall@4": "3/6",
+   "top1": "2/6",
+   "wrong_clauses_returned": 2,
+   "empty_results": 3
+  },
+  "min_score=3.0 formal": {
+   "recall@4": "8/8",
+   "top1": "8/8",
+   "wrong_clauses_returned": 0,
+   "empty_results": 0
+  },
+  "min_score=3.0 informal": {
+   "recall@4": "2/6",
+   "top1": "2/6",
+   "wrong_clauses_returned": 0,
+   "empty_results": 4
+  },
+  "min_score=4.5 formal": {
+   "recall@4": "8/8",
+   "top1": "8/8",
+   "wrong_clauses_returned": 0,
+   "empty_results": 0
+  },
+  "min_score=4.5 informal": {
+   "recall@4": "0/6",
+   "top1": "0/6",
+   "wrong_clauses_returned": 0,
+   "empty_results": 6
+  }
+ },
+ "precedent": {
+  "alerts": 53,
+  "precedent_shown": 42,
+  "outcome_agrees_with_ground_truth": 42,
+  "precision_when_shown": 1.0
+ }
+}

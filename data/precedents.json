@@ -1,0 +1,338 @@
+[
+ {
+  "case_id": "PC-0001",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "lots of tiny charges (under $5) on a gift card site within minutes, looked like card testing. declined and reissued card. (amt ~$611)"
+ },
+ {
+  "case_id": "PC-0002",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "bunch of small auths in a few mins at a digital goods shop, bot testing the card. declined, card blocked. (amt ~$733)"
+ },
+ {
+  "case_id": "PC-0003",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "lots of tiny charges (under $5) on a gift card site within minutes, looked like card testing. declined and reissued card. (amt ~$111)"
+ },
+ {
+  "case_id": "PC-0004",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "bunch of small auths in a few mins at a digital goods shop, bot testing the card. declined, card blocked. (amt ~$76)"
+ },
+ {
+  "case_id": "PC-0005",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "lots of tiny charges (under $5) on a gift card site within minutes, looked like card testing. declined and reissued card. (amt ~$878)"
+ },
+ {
+  "case_id": "PC-0006",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "bunch of small auths in a few mins at a digital goods shop, bot testing the card. declined, card blocked. (amt ~$325)"
+ },
+ {
+  "case_id": "PC-0007",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "lots of tiny charges (under $5) on a gift card site within minutes, looked like card testing. declined and reissued card. (amt ~$417)"
+ },
+ {
+  "case_id": "PC-0008",
+  "pattern": "card_testing",
+  "outcome": "decline",
+  "text": "lots of tiny charges (under $5) on a gift card site within minutes, looked like card testing. declined and reissued card. (amt ~$24)"
+ },
+ {
+  "case_id": "PC-0009",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "impossible travel, two countries within an hour, new device on the account. declined, customer contacted. (amt ~$29)"
+ },
+ {
+  "case_id": "PC-0010",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "login from a new phone then a big crypto purchase abroad right after a local txn, customer was not travelling. declined and locked account. (amt ~$222)"
+ },
+ {
+  "case_id": "PC-0011",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "impossible travel, two countries within an hour, new device on the account. declined, customer contacted. (amt ~$67)"
+ },
+ {
+  "case_id": "PC-0012",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "impossible travel, two countries within an hour, new device on the account. declined, customer contacted. (amt ~$820)"
+ },
+ {
+  "case_id": "PC-0013",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "login from a new phone then a big crypto purchase abroad right after a local txn, customer was not travelling. declined and locked account. (amt ~$308)"
+ },
+ {
+  "case_id": "PC-0014",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "login from a new phone then a big crypto purchase abroad right after a local txn, customer was not travelling. declined and locked account. (amt ~$739)"
+ },
+ {
+  "case_id": "PC-0015",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "login from a new phone then a big crypto purchase abroad right after a local txn, customer was not travelling. declined and locked account. (amt ~$654)"
+ },
+ {
+  "case_id": "PC-0016",
+  "pattern": "account_takeover",
+  "outcome": "decline",
+  "text": "login from a new phone then a big crypto purchase abroad right after a local txn, customer was not travelling. declined and locked account. (amt ~$611)"
+ },
+ {
+  "case_id": "PC-0017",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device was tied to a bunch of other cards, mule ring suspected even though amount looked normal. declined. (amt ~$315)"
+ },
+ {
+  "case_id": "PC-0018",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device risk feed flagged, many cards on one device. declined and passed to ring investigation. (amt ~$535)"
+ },
+ {
+  "case_id": "PC-0019",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device was tied to a bunch of other cards, mule ring suspected even though amount looked normal. declined. (amt ~$245)"
+ },
+ {
+  "case_id": "PC-0020",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device was tied to a bunch of other cards, mule ring suspected even though amount looked normal. declined. (amt ~$30)"
+ },
+ {
+  "case_id": "PC-0021",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device risk feed flagged, many cards on one device. declined and passed to ring investigation. (amt ~$129)"
+ },
+ {
+  "case_id": "PC-0022",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device risk feed flagged, many cards on one device. declined and passed to ring investigation. (amt ~$635)"
+ },
+ {
+  "case_id": "PC-0023",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device was tied to a bunch of other cards, mule ring suspected even though amount looked normal. declined. (amt ~$853)"
+ },
+ {
+  "case_id": "PC-0024",
+  "pattern": "device_ring",
+  "outcome": "decline",
+  "text": "device was tied to a bunch of other cards, mule ring suspected even though amount looked normal. declined. (amt ~$343)"
+ },
+ {
+  "case_id": "PC-0025",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "customer was abroad and told us earlier, verified on callback. approved. (amt ~$67)"
+ },
+ {
+  "case_id": "PC-0026",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "customer was abroad and told us earlier, verified on callback. approved. (amt ~$123)"
+ },
+ {
+  "case_id": "PC-0027",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "foreign hotel charge, travel notice already on file and verified. approved. (amt ~$92)"
+ },
+ {
+  "case_id": "PC-0028",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "foreign hotel charge, travel notice already on file and verified. approved. (amt ~$507)"
+ },
+ {
+  "case_id": "PC-0029",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "foreign hotel charge, travel notice already on file and verified. approved. (amt ~$801)"
+ },
+ {
+  "case_id": "PC-0030",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "foreign hotel charge, travel notice already on file and verified. approved. (amt ~$735)"
+ },
+ {
+  "case_id": "PC-0031",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "foreign hotel charge, travel notice already on file and verified. approved. (amt ~$433)"
+ },
+ {
+  "case_id": "PC-0032",
+  "pattern": "travel",
+  "outcome": "approve",
+  "text": "customer was abroad and told us earlier, verified on callback. approved. (amt ~$256)"
+ },
+ {
+  "case_id": "PC-0033",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "new device only, usual merchant and usual amount. approved. (amt ~$258)"
+ },
+ {
+  "case_id": "PC-0034",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "new device only, usual merchant and usual amount. approved. (amt ~$583)"
+ },
+ {
+  "case_id": "PC-0035",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "customer got a new phone, everything else normal, low risk merchant. approved. (amt ~$115)"
+ },
+ {
+  "case_id": "PC-0036",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "customer got a new phone, everything else normal, low risk merchant. approved. (amt ~$353)"
+ },
+ {
+  "case_id": "PC-0037",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "customer got a new phone, everything else normal, low risk merchant. approved. (amt ~$859)"
+ },
+ {
+  "case_id": "PC-0038",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "customer got a new phone, everything else normal, low risk merchant. approved. (amt ~$799)"
+ },
+ {
+  "case_id": "PC-0039",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "new device only, usual merchant and usual amount. approved. (amt ~$530)"
+ },
+ {
+  "case_id": "PC-0040",
+  "pattern": "new_device",
+  "outcome": "approve",
+  "text": "new device only, usual merchant and usual amount. approved. (amt ~$285)"
+ },
+ {
+  "case_id": "PC-0041",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "shared family tablet with several relatives cards on it, all legit. approved after callback. (amt ~$522)"
+ },
+ {
+  "case_id": "PC-0042",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "household device flagged by feed, family members confirmed. approved. (amt ~$896)"
+ },
+ {
+  "case_id": "PC-0043",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "shared family tablet with several relatives cards on it, all legit. approved after callback. (amt ~$347)"
+ },
+ {
+  "case_id": "PC-0044",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "household device flagged by feed, family members confirmed. approved. (amt ~$272)"
+ },
+ {
+  "case_id": "PC-0045",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "household device flagged by feed, family members confirmed. approved. (amt ~$348)"
+ },
+ {
+  "case_id": "PC-0046",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "shared family tablet with several relatives cards on it, all legit. approved after callback. (amt ~$160)"
+ },
+ {
+  "case_id": "PC-0047",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "shared family tablet with several relatives cards on it, all legit. approved after callback. (amt ~$479)"
+ },
+ {
+  "case_id": "PC-0048",
+  "pattern": "household_device",
+  "outcome": "approve",
+  "text": "household device flagged by feed, family members confirmed. approved. (amt ~$357)"
+ },
+ {
+  "case_id": "PC-0049",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "big purchase at electronics store plus unusual merchant, could not reach customer, escalated to senior analyst. (amt ~$157)"
+ },
+ {
+  "case_id": "PC-0050",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "big purchase at electronics store plus unusual merchant, could not reach customer, escalated to senior analyst. (amt ~$626)"
+ },
+ {
+  "case_id": "PC-0051",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "foreign charge on a new device with no travel notice, mixed signals, escalated. (amt ~$803)"
+ },
+ {
+  "case_id": "PC-0052",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "foreign charge on a new device with no travel notice, mixed signals, escalated. (amt ~$538)"
+ },
+ {
+  "case_id": "PC-0053",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "big purchase at electronics store plus unusual merchant, could not reach customer, escalated to senior analyst. (amt ~$369)"
+ },
+ {
+  "case_id": "PC-0054",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "foreign charge on a new device with no travel notice, mixed signals, escalated. (amt ~$285)"
+ },
+ {
+  "case_id": "PC-0055",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "big purchase at electronics store plus unusual merchant, could not reach customer, escalated to senior analyst. (amt ~$405)"
+ },
+ {
+  "case_id": "PC-0056",
+  "pattern": "ambiguous",
+  "outcome": "escalate",
+  "text": "big purchase at electronics store plus unusual merchant, could not reach customer, escalated to senior analyst. (amt ~$800)"
+ }
+]

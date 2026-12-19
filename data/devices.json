@@ -1,0 +1,2775 @@
+{
+ "D0001a": {
+  "device_id": "D0001a",
+  "first_seen": "2025-02-17T05:00:00",
+  "linked_cards": [
+   "K0001"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.164"
+  ]
+ },
+ "D0001b": {
+  "device_id": "D0001b",
+  "first_seen": "2025-04-11T05:00:00",
+  "linked_cards": [
+   "K0001"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.29"
+  ]
+ },
+ "D0001x": {
+  "device_id": "D0001x",
+  "first_seen": "2026-02-27T02:00:00",
+  "linked_cards": [
+   "K0001",
+   "K9352",
+   "K9692",
+   "K9708",
+   "K9140",
+   "K9734",
+   "K9183",
+   "K9529",
+   "K9773"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.7"
+  ]
+ },
+ "D0002a": {
+  "device_id": "D0002a",
+  "first_seen": "2025-08-18T20:00:00",
+  "linked_cards": [
+   "K0002",
+   "K9355",
+   "K9968",
+   "K9224"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.190"
+  ]
+ },
+ "D0002b": {
+  "device_id": "D0002b",
+  "first_seen": "2025-05-24T20:00:00",
+  "linked_cards": [
+   "K0002"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.71"
+  ]
+ },
+ "D0003a": {
+  "device_id": "D0003a",
+  "first_seen": "2025-03-13T09:00:00",
+  "linked_cards": [
+   "K0003"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.63"
+  ]
+ },
+ "D0004a": {
+  "device_id": "D0004a",
+  "first_seen": "2025-02-18T06:00:00",
+  "linked_cards": [
+   "K0004"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.58"
+  ]
+ },
+ "D0005a": {
+  "device_id": "D0005a",
+  "first_seen": "2025-09-12T04:00:00",
+  "linked_cards": [
+   "K0005"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.36"
+  ]
+ },
+ "D0005x": {
+  "device_id": "D0005x",
+  "first_seen": "2026-02-26T01:00:00",
+  "linked_cards": [
+   "K0005",
+   "K9905",
+   "K9652",
+   "K9997",
+   "K9474",
+   "K9643",
+   "K9613"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.189"
+  ]
+ },
+ "D0006a": {
+  "device_id": "D0006a",
+  "first_seen": "2025-06-01T17:00:00",
+  "linked_cards": [
+   "K0006"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.27"
+  ]
+ },
+ "D0006x": {
+  "device_id": "D0006x",
+  "first_seen": "2026-02-27T14:00:00",
+  "linked_cards": [
+   "K0006",
+   "K9168",
+   "K9193",
+   "K9951",
+   "K9187",
+   "K9195",
+   "K9542",
+   "K9198"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.174"
+  ]
+ },
+ "D0007a": {
+  "device_id": "D0007a",
+  "first_seen": "2025-03-30T12:00:00",
+  "linked_cards": [
+   "K0007"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.190"
+  ]
+ },
+ "D0008a": {
+  "device_id": "D0008a",
+  "first_seen": "2025-10-08T02:00:00",
+  "linked_cards": [
+   "K0008"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.229"
+  ]
+ },
+ "D0008x": {
+  "device_id": "D0008x",
+  "first_seen": "2026-02-23T23:00:00",
+  "linked_cards": [
+   "K0008",
+   "K9627",
+   "K9507",
+   "K9934",
+   "K9656",
+   "K9584",
+   "K9359",
+   "K9137"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.140"
+  ]
+ },
+ "D0009a": {
+  "device_id": "D0009a",
+  "first_seen": "2025-10-06T11:00:00",
+  "linked_cards": [
+   "K0009"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.23"
+  ]
+ },
+ "D0010a": {
+  "device_id": "D0010a",
+  "first_seen": "2025-05-22T20:00:00",
+  "linked_cards": [
+   "K0010"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.152"
+  ]
+ },
+ "D0011a": {
+  "device_id": "D0011a",
+  "first_seen": "2025-04-05T08:00:00",
+  "linked_cards": [
+   "K0011"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.109"
+  ]
+ },
+ "D0011b": {
+  "device_id": "D0011b",
+  "first_seen": "2025-03-25T08:00:00",
+  "linked_cards": [
+   "K0011"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.9"
+  ]
+ },
+ "D0011n": {
+  "device_id": "D0011n",
+  "first_seen": "2026-02-25T08:00:00",
+  "linked_cards": [
+   "K0011"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.8"
+  ]
+ },
+ "D0012a": {
+  "device_id": "D0012a",
+  "first_seen": "2025-05-18T19:00:00",
+  "linked_cards": [
+   "K0012"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.24"
+  ]
+ },
+ "D0012n": {
+  "device_id": "D0012n",
+  "first_seen": "2026-02-24T19:00:00",
+  "linked_cards": [
+   "K0012"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.56"
+  ]
+ },
+ "D0013a": {
+  "device_id": "D0013a",
+  "first_seen": "2025-03-12T06:00:00",
+  "linked_cards": [
+   "K0013"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.60"
+  ]
+ },
+ "D0014a": {
+  "device_id": "D0014a",
+  "first_seen": "2025-05-13T08:00:00",
+  "linked_cards": [
+   "K0014",
+   "K9765",
+   "K9268",
+   "K9550"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.130"
+  ]
+ },
+ "D0014b": {
+  "device_id": "D0014b",
+  "first_seen": "2025-07-18T08:00:00",
+  "linked_cards": [
+   "K0014"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.155"
+  ]
+ },
+ "D0015a": {
+  "device_id": "D0015a",
+  "first_seen": "2025-03-13T19:00:00",
+  "linked_cards": [
+   "K0015"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.7"
+  ]
+ },
+ "D0015x": {
+  "device_id": "D0015x",
+  "first_seen": "2026-02-22T16:00:00",
+  "linked_cards": [
+   "K0015",
+   "K9850",
+   "K9659",
+   "K9878",
+   "K9915",
+   "K9351"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.144"
+  ]
+ },
+ "D0016a": {
+  "device_id": "D0016a",
+  "first_seen": "2025-10-26T17:00:00",
+  "linked_cards": [
+   "K0016"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.51"
+  ]
+ },
+ "D0016x": {
+  "device_id": "D0016x",
+  "first_seen": "2026-02-23T14:00:00",
+  "linked_cards": [
+   "K0016",
+   "K9882",
+   "K9324",
+   "K9689",
+   "K9966"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.184"
+  ]
+ },
+ "D0017a": {
+  "device_id": "D0017a",
+  "first_seen": "2025-10-12T04:00:00",
+  "linked_cards": [
+   "K0017"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.167"
+  ]
+ },
+ "D0017x": {
+  "device_id": "D0017x",
+  "first_seen": "2026-02-23T01:00:00",
+  "linked_cards": [
+   "K0017",
+   "K9208"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.180"
+  ]
+ },
+ "D0018a": {
+  "device_id": "D0018a",
+  "first_seen": "2025-09-09T04:00:00",
+  "linked_cards": [
+   "K0018"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.140"
+  ]
+ },
+ "D0018x": {
+  "device_id": "D0018x",
+  "first_seen": "2026-02-26T01:00:00",
+  "linked_cards": [
+   "K0018",
+   "K9875",
+   "K9953"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.108"
+  ]
+ },
+ "D0019a": {
+  "device_id": "D0019a",
+  "first_seen": "2025-08-26T07:00:00",
+  "linked_cards": [
+   "K0019"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.57"
+  ]
+ },
+ "D0019n": {
+  "device_id": "D0019n",
+  "first_seen": "2026-02-27T07:00:00",
+  "linked_cards": [
+   "K0019"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.115"
+  ]
+ },
+ "D0020a": {
+  "device_id": "D0020a",
+  "first_seen": "2025-02-08T06:00:00",
+  "linked_cards": [
+   "K0020"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.151"
+  ]
+ },
+ "D0020n": {
+  "device_id": "D0020n",
+  "first_seen": "2026-02-19T06:00:00",
+  "linked_cards": [
+   "K0020"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.72"
+  ]
+ },
+ "D0021a": {
+  "device_id": "D0021a",
+  "first_seen": "2025-05-29T00:00:00",
+  "linked_cards": [
+   "K0021"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.208"
+  ]
+ },
+ "D0021x": {
+  "device_id": "D0021x",
+  "first_seen": "2026-02-23T21:00:00",
+  "linked_cards": [
+   "K0021",
+   "K9237",
+   "K9575",
+   "K9613",
+   "K9622",
+   "K9192",
+   "K9506"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.223"
+  ]
+ },
+ "D0022a": {
+  "device_id": "D0022a",
+  "first_seen": "2025-08-15T22:00:00",
+  "linked_cards": [
+   "K0022"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.2"
+  ]
+ },
+ "D0022x": {
+  "device_id": "D0022x",
+  "first_seen": "2026-02-22T19:00:00",
+  "linked_cards": [
+   "K0022",
+   "K9468",
+   "K9344",
+   "K9770",
+   "K9100"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.195"
+  ]
+ },
+ "D0023a": {
+  "device_id": "D0023a",
+  "first_seen": "2025-07-18T17:00:00",
+  "linked_cards": [
+   "K0023"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.207"
+  ]
+ },
+ "D0023x": {
+  "device_id": "D0023x",
+  "first_seen": "2026-02-25T14:00:00",
+  "linked_cards": [
+   "K0023",
+   "K9959",
+   "K9744",
+   "K9198",
+   "K9560",
+   "K9862",
+   "K9442",
+   "K9366",
+   "K9469"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.41"
+  ]
+ },
+ "D0024a": {
+  "device_id": "D0024a",
+  "first_seen": "2025-08-25T13:00:00",
+  "linked_cards": [
+   "K0024"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.179"
+  ]
+ },
+ "D0024b": {
+  "device_id": "D0024b",
+  "first_seen": "2025-04-30T13:00:00",
+  "linked_cards": [
+   "K0024"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.109"
+  ]
+ },
+ "D0025a": {
+  "device_id": "D0025a",
+  "first_seen": "2025-06-24T19:00:00",
+  "linked_cards": [
+   "K0025"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.88"
+  ]
+ },
+ "D0025b": {
+  "device_id": "D0025b",
+  "first_seen": "2025-04-15T19:00:00",
+  "linked_cards": [
+   "K0025"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.72"
+  ]
+ },
+ "D0025x": {
+  "device_id": "D0025x",
+  "first_seen": "2026-02-26T16:00:00",
+  "linked_cards": [
+   "K0025",
+   "K9663",
+   "K9432",
+   "K9965",
+   "K9480",
+   "K9522",
+   "K9882"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.40"
+  ]
+ },
+ "D0026a": {
+  "device_id": "D0026a",
+  "first_seen": "2025-06-18T16:00:00",
+  "linked_cards": [
+   "K0026"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.56"
+  ]
+ },
+ "D0027a": {
+  "device_id": "D0027a",
+  "first_seen": "2025-10-16T10:00:00",
+  "linked_cards": [
+   "K0027"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.246"
+  ]
+ },
+ "D0028a": {
+  "device_id": "D0028a",
+  "first_seen": "2025-04-11T23:00:00",
+  "linked_cards": [
+   "K0028"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.196"
+  ]
+ },
+ "D0028b": {
+  "device_id": "D0028b",
+  "first_seen": "2025-02-05T23:00:00",
+  "linked_cards": [
+   "K0028"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.87"
+  ]
+ },
+ "D0028x": {
+  "device_id": "D0028x",
+  "first_seen": "2026-02-21T20:00:00",
+  "linked_cards": [
+   "K0028",
+   "K9741",
+   "K9647",
+   "K9962",
+   "K9269",
+   "K9684",
+   "K9720",
+   "K9498"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.27"
+  ]
+ },
+ "D0029a": {
+  "device_id": "D0029a",
+  "first_seen": "2025-09-15T03:00:00",
+  "linked_cards": [
+   "K0029"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.24"
+  ]
+ },
+ "D0029b": {
+  "device_id": "D0029b",
+  "first_seen": "2025-02-17T03:00:00",
+  "linked_cards": [
+   "K0029"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.98"
+  ]
+ },
+ "D0029n": {
+  "device_id": "D0029n",
+  "first_seen": "2026-02-24T03:00:00",
+  "linked_cards": [
+   "K0029"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.25"
+  ]
+ },
+ "D0030a": {
+  "device_id": "D0030a",
+  "first_seen": "2025-05-28T09:00:00",
+  "linked_cards": [
+   "K0030"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.92"
+  ]
+ },
+ "D0030b": {
+  "device_id": "D0030b",
+  "first_seen": "2025-03-22T09:00:00",
+  "linked_cards": [
+   "K0030"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.217"
+  ]
+ },
+ "D0030n": {
+  "device_id": "D0030n",
+  "first_seen": "2026-02-26T09:00:00",
+  "linked_cards": [
+   "K0030"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.89"
+  ]
+ },
+ "D0031a": {
+  "device_id": "D0031a",
+  "first_seen": "2025-05-13T16:00:00",
+  "linked_cards": [
+   "K0031"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.155"
+  ]
+ },
+ "D0031n": {
+  "device_id": "D0031n",
+  "first_seen": "2026-02-20T16:00:00",
+  "linked_cards": [
+   "K0031"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.68"
+  ]
+ },
+ "D0032a": {
+  "device_id": "D0032a",
+  "first_seen": "2025-10-06T14:00:00",
+  "linked_cards": [
+   "K0032",
+   "K9855",
+   "K9870",
+   "K9694"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.207"
+  ]
+ },
+ "D0032b": {
+  "device_id": "D0032b",
+  "first_seen": "2025-08-19T14:00:00",
+  "linked_cards": [
+   "K0032"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.12"
+  ]
+ },
+ "D0033a": {
+  "device_id": "D0033a",
+  "first_seen": "2025-06-10T11:00:00",
+  "linked_cards": [
+   "K0033"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.187"
+  ]
+ },
+ "D0033b": {
+  "device_id": "D0033b",
+  "first_seen": "2025-02-09T11:00:00",
+  "linked_cards": [
+   "K0033"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.118"
+  ]
+ },
+ "D0033n": {
+  "device_id": "D0033n",
+  "first_seen": "2026-02-20T11:00:00",
+  "linked_cards": [
+   "K0033"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.138"
+  ]
+ },
+ "D0034a": {
+  "device_id": "D0034a",
+  "first_seen": "2025-05-25T06:00:00",
+  "linked_cards": [
+   "K0034"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.32"
+  ]
+ },
+ "D0034x": {
+  "device_id": "D0034x",
+  "first_seen": "2026-02-24T03:00:00",
+  "linked_cards": [
+   "K0034",
+   "K9397",
+   "K9975"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.250"
+  ]
+ },
+ "D0035a": {
+  "device_id": "D0035a",
+  "first_seen": "2025-04-05T21:00:00",
+  "linked_cards": [
+   "K0035"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.237"
+  ]
+ },
+ "D0035x": {
+  "device_id": "D0035x",
+  "first_seen": "2026-02-25T18:00:00",
+  "linked_cards": [
+   "K0035",
+   "K9749"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.97"
+  ]
+ },
+ "D0036a": {
+  "device_id": "D0036a",
+  "first_seen": "2025-08-03T04:00:00",
+  "linked_cards": [
+   "K0036"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.21"
+  ]
+ },
+ "D0036x": {
+  "device_id": "D0036x",
+  "first_seen": "2026-03-01T01:00:00",
+  "linked_cards": [
+   "K0036",
+   "K9150",
+   "K9510",
+   "K9732",
+   "K9539",
+   "K9714"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.142"
+  ]
+ },
+ "D0037a": {
+  "device_id": "D0037a",
+  "first_seen": "2025-02-03T16:00:00",
+  "linked_cards": [
+   "K0037",
+   "K9660",
+   "K9716",
+   "K9490"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.76"
+  ]
+ },
+ "D0037b": {
+  "device_id": "D0037b",
+  "first_seen": "2025-03-22T16:00:00",
+  "linked_cards": [
+   "K0037"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.213"
+  ]
+ },
+ "D0038a": {
+  "device_id": "D0038a",
+  "first_seen": "2025-07-16T14:00:00",
+  "linked_cards": [
+   "K0038"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.161"
+  ]
+ },
+ "D0038b": {
+  "device_id": "D0038b",
+  "first_seen": "2025-08-08T14:00:00",
+  "linked_cards": [
+   "K0038"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.159"
+  ]
+ },
+ "D0038x": {
+  "device_id": "D0038x",
+  "first_seen": "2026-02-27T11:00:00",
+  "linked_cards": [
+   "K0038",
+   "K9823"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.227"
+  ]
+ },
+ "D0039a": {
+  "device_id": "D0039a",
+  "first_seen": "2025-05-06T16:00:00",
+  "linked_cards": [
+   "K0039"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.221"
+  ]
+ },
+ "D0039x": {
+  "device_id": "D0039x",
+  "first_seen": "2026-02-21T13:00:00",
+  "linked_cards": [
+   "K0039",
+   "K9496",
+   "K9338"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.93"
+  ]
+ },
+ "D0040a": {
+  "device_id": "D0040a",
+  "first_seen": "2025-01-28T03:00:00",
+  "linked_cards": [
+   "K0040"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.148"
+  ]
+ },
+ "D0040x": {
+  "device_id": "D0040x",
+  "first_seen": "2026-02-24T00:00:00",
+  "linked_cards": [
+   "K0040",
+   "K9230"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.50"
+  ]
+ },
+ "D0041a": {
+  "device_id": "D0041a",
+  "first_seen": "2025-07-05T05:00:00",
+  "linked_cards": [
+   "K0041"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.181"
+  ]
+ },
+ "D0041x": {
+  "device_id": "D0041x",
+  "first_seen": "2026-02-24T02:00:00",
+  "linked_cards": [
+   "K0041",
+   "K9353",
+   "K9154"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.18"
+  ]
+ },
+ "D0042a": {
+  "device_id": "D0042a",
+  "first_seen": "2025-07-14T16:00:00",
+  "linked_cards": [
+   "K0042"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.12"
+  ]
+ },
+ "D0042b": {
+  "device_id": "D0042b",
+  "first_seen": "2025-03-08T16:00:00",
+  "linked_cards": [
+   "K0042"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.170"
+  ]
+ },
+ "D0042n": {
+  "device_id": "D0042n",
+  "first_seen": "2026-02-21T16:00:00",
+  "linked_cards": [
+   "K0042"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.59"
+  ]
+ },
+ "D0043a": {
+  "device_id": "D0043a",
+  "first_seen": "2025-09-25T13:00:00",
+  "linked_cards": [
+   "K0043"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.198"
+  ]
+ },
+ "D0043b": {
+  "device_id": "D0043b",
+  "first_seen": "2025-07-10T13:00:00",
+  "linked_cards": [
+   "K0043"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.75"
+  ]
+ },
+ "D0044a": {
+  "device_id": "D0044a",
+  "first_seen": "2025-06-03T23:00:00",
+  "linked_cards": [
+   "K0044"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.21"
+  ]
+ },
+ "D0044b": {
+  "device_id": "D0044b",
+  "first_seen": "2025-03-12T23:00:00",
+  "linked_cards": [
+   "K0044"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.219"
+  ]
+ },
+ "D0044n": {
+  "device_id": "D0044n",
+  "first_seen": "2026-02-22T23:00:00",
+  "linked_cards": [
+   "K0044"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.60"
+  ]
+ },
+ "D0045a": {
+  "device_id": "D0045a",
+  "first_seen": "2025-05-01T11:00:00",
+  "linked_cards": [
+   "K0045"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.222"
+  ]
+ },
+ "D0045b": {
+  "device_id": "D0045b",
+  "first_seen": "2025-10-09T11:00:00",
+  "linked_cards": [
+   "K0045"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.26"
+  ]
+ },
+ "D0046a": {
+  "device_id": "D0046a",
+  "first_seen": "2025-03-16T13:00:00",
+  "linked_cards": [
+   "K0046",
+   "K9777",
+   "K9943",
+   "K9640"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.98"
+  ]
+ },
+ "D0046b": {
+  "device_id": "D0046b",
+  "first_seen": "2025-05-23T13:00:00",
+  "linked_cards": [
+   "K0046"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.72"
+  ]
+ },
+ "D0047a": {
+  "device_id": "D0047a",
+  "first_seen": "2025-01-31T00:00:00",
+  "linked_cards": [
+   "K0047",
+   "K9386",
+   "K9721",
+   "K9203"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.117"
+  ]
+ },
+ "D0048a": {
+  "device_id": "D0048a",
+  "first_seen": "2025-09-08T06:00:00",
+  "linked_cards": [
+   "K0048"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.163"
+  ]
+ },
+ "D0048b": {
+  "device_id": "D0048b",
+  "first_seen": "2025-10-21T06:00:00",
+  "linked_cards": [
+   "K0048"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.214"
+  ]
+ },
+ "D0049a": {
+  "device_id": "D0049a",
+  "first_seen": "2025-04-23T18:00:00",
+  "linked_cards": [
+   "K0049"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.94"
+  ]
+ },
+ "D0050a": {
+  "device_id": "D0050a",
+  "first_seen": "2025-05-26T19:00:00",
+  "linked_cards": [
+   "K0050"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.42"
+  ]
+ },
+ "D0050b": {
+  "device_id": "D0050b",
+  "first_seen": "2025-07-27T19:00:00",
+  "linked_cards": [
+   "K0050"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.95"
+  ]
+ },
+ "D0051a": {
+  "device_id": "D0051a",
+  "first_seen": "2025-02-26T17:00:00",
+  "linked_cards": [
+   "K0051"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.91"
+  ]
+ },
+ "D0052a": {
+  "device_id": "D0052a",
+  "first_seen": "2025-03-09T04:00:00",
+  "linked_cards": [
+   "K0052"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.54"
+  ]
+ },
+ "D0053a": {
+  "device_id": "D0053a",
+  "first_seen": "2025-10-04T18:00:00",
+  "linked_cards": [
+   "K0053"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.172"
+  ]
+ },
+ "D0053b": {
+  "device_id": "D0053b",
+  "first_seen": "2025-08-31T18:00:00",
+  "linked_cards": [
+   "K0053"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.69"
+  ]
+ },
+ "D0053n": {
+  "device_id": "D0053n",
+  "first_seen": "2026-02-21T18:00:00",
+  "linked_cards": [
+   "K0053"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.180"
+  ]
+ },
+ "D0054a": {
+  "device_id": "D0054a",
+  "first_seen": "2025-10-15T03:00:00",
+  "linked_cards": [
+   "K0054"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.240"
+  ]
+ },
+ "D0054b": {
+  "device_id": "D0054b",
+  "first_seen": "2025-06-27T03:00:00",
+  "linked_cards": [
+   "K0054"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.175"
+  ]
+ },
+ "D0055a": {
+  "device_id": "D0055a",
+  "first_seen": "2025-02-27T16:00:00",
+  "linked_cards": [
+   "K0055"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.166"
+  ]
+ },
+ "D0055b": {
+  "device_id": "D0055b",
+  "first_seen": "2025-06-04T16:00:00",
+  "linked_cards": [
+   "K0055"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.19"
+  ]
+ },
+ "D0055x": {
+  "device_id": "D0055x",
+  "first_seen": "2026-02-27T13:00:00",
+  "linked_cards": [
+   "K0055",
+   "K9798",
+   "K9800"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.156"
+  ]
+ },
+ "D0056a": {
+  "device_id": "D0056a",
+  "first_seen": "2025-07-31T21:00:00",
+  "linked_cards": [
+   "K0056"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.163"
+  ]
+ },
+ "D0056b": {
+  "device_id": "D0056b",
+  "first_seen": "2025-06-09T21:00:00",
+  "linked_cards": [
+   "K0056"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.44"
+  ]
+ },
+ "D0057a": {
+  "device_id": "D0057a",
+  "first_seen": "2025-06-27T01:00:00",
+  "linked_cards": [
+   "K0057"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.137"
+  ]
+ },
+ "D0057x": {
+  "device_id": "D0057x",
+  "first_seen": "2026-02-26T22:00:00",
+  "linked_cards": [
+   "K0057",
+   "K9535",
+   "K9508"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.187"
+  ]
+ },
+ "D0058a": {
+  "device_id": "D0058a",
+  "first_seen": "2025-02-05T17:00:00",
+  "linked_cards": [
+   "K0058"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.63"
+  ]
+ },
+ "D0059a": {
+  "device_id": "D0059a",
+  "first_seen": "2025-03-06T09:00:00",
+  "linked_cards": [
+   "K0059",
+   "K9188",
+   "K9679",
+   "K9574"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.42"
+  ]
+ },
+ "D0059b": {
+  "device_id": "D0059b",
+  "first_seen": "2025-09-28T09:00:00",
+  "linked_cards": [
+   "K0059"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.119"
+  ]
+ },
+ "D0060a": {
+  "device_id": "D0060a",
+  "first_seen": "2025-10-20T13:00:00",
+  "linked_cards": [
+   "K0060"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.98"
+  ]
+ },
+ "D0060b": {
+  "device_id": "D0060b",
+  "first_seen": "2025-08-05T13:00:00",
+  "linked_cards": [
+   "K0060"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.70"
+  ]
+ },
+ "D0060x": {
+  "device_id": "D0060x",
+  "first_seen": "2026-02-27T10:00:00",
+  "linked_cards": [
+   "K0060",
+   "K9532",
+   "K9889",
+   "K9155",
+   "K9410",
+   "K9535",
+   "K9364",
+   "K9859"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.237"
+  ]
+ },
+ "D0061a": {
+  "device_id": "D0061a",
+  "first_seen": "2025-04-24T10:00:00",
+  "linked_cards": [
+   "K0061"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.164"
+  ]
+ },
+ "D0061x": {
+  "device_id": "D0061x",
+  "first_seen": "2026-02-24T07:00:00",
+  "linked_cards": [
+   "K0061",
+   "K9860",
+   "K9715",
+   "K9908",
+   "K9769"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.177"
+  ]
+ },
+ "D0062a": {
+  "device_id": "D0062a",
+  "first_seen": "2025-07-14T18:00:00",
+  "linked_cards": [
+   "K0062"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.143"
+  ]
+ },
+ "D0063a": {
+  "device_id": "D0063a",
+  "first_seen": "2025-09-24T14:00:00",
+  "linked_cards": [
+   "K0063"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.57"
+  ]
+ },
+ "D0064a": {
+  "device_id": "D0064a",
+  "first_seen": "2025-03-03T15:00:00",
+  "linked_cards": [
+   "K0064"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.176"
+  ]
+ },
+ "D0064b": {
+  "device_id": "D0064b",
+  "first_seen": "2025-07-04T15:00:00",
+  "linked_cards": [
+   "K0064"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.84"
+  ]
+ },
+ "D0064x": {
+  "device_id": "D0064x",
+  "first_seen": "2026-02-25T12:00:00",
+  "linked_cards": [
+   "K0064",
+   "K9330"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.216"
+  ]
+ },
+ "D0065a": {
+  "device_id": "D0065a",
+  "first_seen": "2025-10-18T18:00:00",
+  "linked_cards": [
+   "K0065"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.197"
+  ]
+ },
+ "D0065n": {
+  "device_id": "D0065n",
+  "first_seen": "2026-02-21T18:00:00",
+  "linked_cards": [
+   "K0065"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.199"
+  ]
+ },
+ "D0066a": {
+  "device_id": "D0066a",
+  "first_seen": "2025-02-25T14:00:00",
+  "linked_cards": [
+   "K0066"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.15"
+  ]
+ },
+ "D0066x": {
+  "device_id": "D0066x",
+  "first_seen": "2026-02-28T11:00:00",
+  "linked_cards": [
+   "K0066",
+   "K9287",
+   "K9198"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.59"
+  ]
+ },
+ "D0067a": {
+  "device_id": "D0067a",
+  "first_seen": "2025-04-20T09:00:00",
+  "linked_cards": [
+   "K0067"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.211"
+  ]
+ },
+ "D0067x": {
+  "device_id": "D0067x",
+  "first_seen": "2026-02-25T06:00:00",
+  "linked_cards": [
+   "K0067",
+   "K9617",
+   "K9165",
+   "K9330",
+   "K9288",
+   "K9742",
+   "K9299",
+   "K9443"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.9"
+  ]
+ },
+ "D0068a": {
+  "device_id": "D0068a",
+  "first_seen": "2025-06-24T19:00:00",
+  "linked_cards": [
+   "K0068"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.207"
+  ]
+ },
+ "D0068b": {
+  "device_id": "D0068b",
+  "first_seen": "2025-01-30T19:00:00",
+  "linked_cards": [
+   "K0068"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.81"
+  ]
+ },
+ "D0068x": {
+  "device_id": "D0068x",
+  "first_seen": "2026-02-24T16:00:00",
+  "linked_cards": [
+   "K0068",
+   "K9445",
+   "K9141",
+   "K9379",
+   "K9867",
+   "K9877",
+   "K9772",
+   "K9569",
+   "K9775"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.103"
+  ]
+ },
+ "D0069a": {
+  "device_id": "D0069a",
+  "first_seen": "2025-10-21T14:00:00",
+  "linked_cards": [
+   "K0069"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.69"
+  ]
+ },
+ "D0070a": {
+  "device_id": "D0070a",
+  "first_seen": "2025-06-27T19:00:00",
+  "linked_cards": [
+   "K0070"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.17"
+  ]
+ },
+ "D0070b": {
+  "device_id": "D0070b",
+  "first_seen": "2025-07-16T19:00:00",
+  "linked_cards": [
+   "K0070"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.55"
+  ]
+ },
+ "D0070x": {
+  "device_id": "D0070x",
+  "first_seen": "2026-02-28T16:00:00",
+  "linked_cards": [
+   "K0070",
+   "K9674",
+   "K9711",
+   "K9392",
+   "K9914",
+   "K9783",
+   "K9977",
+   "K9354",
+   "K9179"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.234"
+  ]
+ },
+ "D0071a": {
+  "device_id": "D0071a",
+  "first_seen": "2025-10-27T11:00:00",
+  "linked_cards": [
+   "K0071",
+   "K9800",
+   "K9231",
+   "K9707"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.242"
+  ]
+ },
+ "D0071b": {
+  "device_id": "D0071b",
+  "first_seen": "2025-06-14T11:00:00",
+  "linked_cards": [
+   "K0071"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.146"
+  ]
+ },
+ "D0072a": {
+  "device_id": "D0072a",
+  "first_seen": "2025-03-04T02:00:00",
+  "linked_cards": [
+   "K0072"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.225"
+  ]
+ },
+ "D0072x": {
+  "device_id": "D0072x",
+  "first_seen": "2026-02-23T23:00:00",
+  "linked_cards": [
+   "K0072",
+   "K9763"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.184"
+  ]
+ },
+ "D0073a": {
+  "device_id": "D0073a",
+  "first_seen": "2025-02-22T09:00:00",
+  "linked_cards": [
+   "K0073"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.81"
+  ]
+ },
+ "D0074a": {
+  "device_id": "D0074a",
+  "first_seen": "2025-04-25T20:00:00",
+  "linked_cards": [
+   "K0074"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.55"
+  ]
+ },
+ "D0075a": {
+  "device_id": "D0075a",
+  "first_seen": "2025-06-06T21:00:00",
+  "linked_cards": [
+   "K0075"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.168"
+  ]
+ },
+ "D0075x": {
+  "device_id": "D0075x",
+  "first_seen": "2026-02-23T18:00:00",
+  "linked_cards": [
+   "K0075",
+   "K9651",
+   "K9873"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.128"
+  ]
+ },
+ "D0076a": {
+  "device_id": "D0076a",
+  "first_seen": "2025-10-08T06:00:00",
+  "linked_cards": [
+   "K0076"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.102"
+  ]
+ },
+ "D0076x": {
+  "device_id": "D0076x",
+  "first_seen": "2026-02-25T03:00:00",
+  "linked_cards": [
+   "K0076",
+   "K9702",
+   "K9104",
+   "K9209",
+   "K9588"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.227"
+  ]
+ },
+ "D0077a": {
+  "device_id": "D0077a",
+  "first_seen": "2025-06-27T08:00:00",
+  "linked_cards": [
+   "K0077"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.235"
+  ]
+ },
+ "D0077x": {
+  "device_id": "D0077x",
+  "first_seen": "2026-02-28T05:00:00",
+  "linked_cards": [
+   "K0077",
+   "K9962"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.165"
+  ]
+ },
+ "D0078a": {
+  "device_id": "D0078a",
+  "first_seen": "2025-07-22T00:00:00",
+  "linked_cards": [
+   "K0078"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.118"
+  ]
+ },
+ "D0078x": {
+  "device_id": "D0078x",
+  "first_seen": "2026-02-26T21:00:00",
+  "linked_cards": [
+   "K0078",
+   "K9358",
+   "K9954",
+   "K9641",
+   "K9227",
+   "K9669",
+   "K9641",
+   "K9856"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.37"
+  ]
+ },
+ "D0079a": {
+  "device_id": "D0079a",
+  "first_seen": "2025-02-12T15:00:00",
+  "linked_cards": [
+   "K0079"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.68"
+  ]
+ },
+ "D0079x": {
+  "device_id": "D0079x",
+  "first_seen": "2026-02-22T12:00:00",
+  "linked_cards": [
+   "K0079",
+   "K9175"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.36"
+  ]
+ },
+ "D0080a": {
+  "device_id": "D0080a",
+  "first_seen": "2025-09-08T20:00:00",
+  "linked_cards": [
+   "K0080"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.64"
+  ]
+ },
+ "D0080x": {
+  "device_id": "D0080x",
+  "first_seen": "2026-02-24T17:00:00",
+  "linked_cards": [
+   "K0080",
+   "K9657",
+   "K9792"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.191"
+  ]
+ },
+ "D0081a": {
+  "device_id": "D0081a",
+  "first_seen": "2025-08-14T19:00:00",
+  "linked_cards": [
+   "K0081"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.144"
+  ]
+ },
+ "D0081b": {
+  "device_id": "D0081b",
+  "first_seen": "2025-06-28T19:00:00",
+  "linked_cards": [
+   "K0081"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.138"
+  ]
+ },
+ "D0082a": {
+  "device_id": "D0082a",
+  "first_seen": "2025-01-24T10:00:00",
+  "linked_cards": [
+   "K0082"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.68"
+  ]
+ },
+ "D0082x": {
+  "device_id": "D0082x",
+  "first_seen": "2026-02-21T07:00:00",
+  "linked_cards": [
+   "K0082",
+   "K9526",
+   "K9159",
+   "K9432",
+   "K9984",
+   "K9891",
+   "K9697",
+   "K9618",
+   "K9525"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.192"
+  ]
+ },
+ "D0083a": {
+  "device_id": "D0083a",
+  "first_seen": "2025-08-03T16:00:00",
+  "linked_cards": [
+   "K0083"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.150"
+  ]
+ },
+ "D0083b": {
+  "device_id": "D0083b",
+  "first_seen": "2025-08-18T16:00:00",
+  "linked_cards": [
+   "K0083"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.110"
+  ]
+ },
+ "D0084a": {
+  "device_id": "D0084a",
+  "first_seen": "2025-07-29T06:00:00",
+  "linked_cards": [
+   "K0084"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.230"
+  ]
+ },
+ "D0084b": {
+  "device_id": "D0084b",
+  "first_seen": "2025-03-15T06:00:00",
+  "linked_cards": [
+   "K0084"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.150"
+  ]
+ },
+ "D0084n": {
+  "device_id": "D0084n",
+  "first_seen": "2026-02-22T06:00:00",
+  "linked_cards": [
+   "K0084"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.103"
+  ]
+ },
+ "D0085a": {
+  "device_id": "D0085a",
+  "first_seen": "2025-02-20T13:00:00",
+  "linked_cards": [
+   "K0085"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.93"
+  ]
+ },
+ "D0085b": {
+  "device_id": "D0085b",
+  "first_seen": "2025-09-27T13:00:00",
+  "linked_cards": [
+   "K0085"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.57"
+  ]
+ },
+ "D0085x": {
+  "device_id": "D0085x",
+  "first_seen": "2026-02-21T10:00:00",
+  "linked_cards": [
+   "K0085",
+   "K9656",
+   "K9886",
+   "K9665",
+   "K9169",
+   "K9940"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.36"
+  ]
+ },
+ "D0086a": {
+  "device_id": "D0086a",
+  "first_seen": "2025-08-02T20:00:00",
+  "linked_cards": [
+   "K0086"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.131"
+  ]
+ },
+ "D0086b": {
+  "device_id": "D0086b",
+  "first_seen": "2025-10-08T20:00:00",
+  "linked_cards": [
+   "K0086"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.127"
+  ]
+ },
+ "D0087a": {
+  "device_id": "D0087a",
+  "first_seen": "2025-04-11T08:00:00",
+  "linked_cards": [
+   "K0087"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.24"
+  ]
+ },
+ "D0088a": {
+  "device_id": "D0088a",
+  "first_seen": "2025-06-02T18:00:00",
+  "linked_cards": [
+   "K0088"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.194"
+  ]
+ },
+ "D0088b": {
+  "device_id": "D0088b",
+  "first_seen": "2025-07-30T18:00:00",
+  "linked_cards": [
+   "K0088"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.13"
+  ]
+ },
+ "D0088x": {
+  "device_id": "D0088x",
+  "first_seen": "2026-02-27T15:00:00",
+  "linked_cards": [
+   "K0088",
+   "K9995",
+   "K9651",
+   "K9852",
+   "K9495",
+   "K9923",
+   "K9737",
+   "K9681"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.221"
+  ]
+ },
+ "D0089a": {
+  "device_id": "D0089a",
+  "first_seen": "2025-09-25T05:00:00",
+  "linked_cards": [
+   "K0089"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.29"
+  ]
+ },
+ "D0089x": {
+  "device_id": "D0089x",
+  "first_seen": "2026-02-23T02:00:00",
+  "linked_cards": [
+   "K0089",
+   "K9342",
+   "K9229",
+   "K9122",
+   "K9189",
+   "K9235",
+   "K9541",
+   "K9818",
+   "K9882",
+   "K9467"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.40"
+  ]
+ },
+ "D0090a": {
+  "device_id": "D0090a",
+  "first_seen": "2025-07-22T18:00:00",
+  "linked_cards": [
+   "K0090"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.161"
+  ]
+ },
+ "D0091a": {
+  "device_id": "D0091a",
+  "first_seen": "2025-06-09T22:00:00",
+  "linked_cards": [
+   "K0091"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.41"
+  ]
+ },
+ "D0091x": {
+  "device_id": "D0091x",
+  "first_seen": "2026-02-25T19:00:00",
+  "linked_cards": [
+   "K0091",
+   "K9419",
+   "K9271"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.203"
+  ]
+ },
+ "D0092a": {
+  "device_id": "D0092a",
+  "first_seen": "2025-08-05T13:00:00",
+  "linked_cards": [
+   "K0092"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.175"
+  ]
+ },
+ "D0092x": {
+  "device_id": "D0092x",
+  "first_seen": "2026-02-27T10:00:00",
+  "linked_cards": [
+   "K0092",
+   "K9613",
+   "K9157",
+   "K9475",
+   "K9515",
+   "K9670"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.109"
+  ]
+ },
+ "D0093a": {
+  "device_id": "D0093a",
+  "first_seen": "2025-10-08T01:00:00",
+  "linked_cards": [
+   "K0093"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.153"
+  ]
+ },
+ "D0094a": {
+  "device_id": "D0094a",
+  "first_seen": "2025-02-03T04:00:00",
+  "linked_cards": [
+   "K0094"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.17"
+  ]
+ },
+ "D0094x": {
+  "device_id": "D0094x",
+  "first_seen": "2026-03-01T01:00:00",
+  "linked_cards": [
+   "K0094",
+   "K9898",
+   "K9512",
+   "K9589",
+   "K9305",
+   "K9432",
+   "K9553"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.99"
+  ]
+ },
+ "D0095a": {
+  "device_id": "D0095a",
+  "first_seen": "2025-08-09T04:00:00",
+  "linked_cards": [
+   "K0095"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.98"
+  ]
+ },
+ "D0095b": {
+  "device_id": "D0095b",
+  "first_seen": "2025-02-12T04:00:00",
+  "linked_cards": [
+   "K0095"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.153"
+  ]
+ },
+ "D0095x": {
+  "device_id": "D0095x",
+  "first_seen": "2026-02-27T01:00:00",
+  "linked_cards": [
+   "K0095",
+   "K9686",
+   "K9558",
+   "K9707",
+   "K9560",
+   "K9416",
+   "K9191"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.120"
+  ]
+ },
+ "D0096a": {
+  "device_id": "D0096a",
+  "first_seen": "2025-05-11T22:00:00",
+  "linked_cards": [
+   "K0096"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.136"
+  ]
+ },
+ "D0096b": {
+  "device_id": "D0096b",
+  "first_seen": "2025-10-11T22:00:00",
+  "linked_cards": [
+   "K0096"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.65"
+  ]
+ },
+ "D0096n": {
+  "device_id": "D0096n",
+  "first_seen": "2026-02-23T22:00:00",
+  "linked_cards": [
+   "K0096"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.249"
+  ]
+ },
+ "D0097a": {
+  "device_id": "D0097a",
+  "first_seen": "2025-05-26T12:00:00",
+  "linked_cards": [
+   "K0097"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.142"
+  ]
+ },
+ "D0098a": {
+  "device_id": "D0098a",
+  "first_seen": "2025-06-04T13:00:00",
+  "linked_cards": [
+   "K0098"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.221"
+  ]
+ },
+ "D0098b": {
+  "device_id": "D0098b",
+  "first_seen": "2025-08-15T13:00:00",
+  "linked_cards": [
+   "K0098"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.242"
+  ]
+ },
+ "D0098x": {
+  "device_id": "D0098x",
+  "first_seen": "2026-02-27T10:00:00",
+  "linked_cards": [
+   "K0098",
+   "K9532",
+   "K9519",
+   "K9121",
+   "K9855",
+   "K9804",
+   "K9863",
+   "K9272"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.3"
+  ]
+ },
+ "D0099a": {
+  "device_id": "D0099a",
+  "first_seen": "2025-07-23T09:00:00",
+  "linked_cards": [
+   "K0099"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.175"
+  ]
+ },
+ "D0100a": {
+  "device_id": "D0100a",
+  "first_seen": "2025-10-01T01:00:00",
+  "linked_cards": [
+   "K0100"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.185"
+  ]
+ },
+ "D0100b": {
+  "device_id": "D0100b",
+  "first_seen": "2025-10-23T01:00:00",
+  "linked_cards": [
+   "K0100"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.30"
+  ]
+ },
+ "D0101a": {
+  "device_id": "D0101a",
+  "first_seen": "2025-05-31T07:00:00",
+  "linked_cards": [
+   "K0101"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.175"
+  ]
+ },
+ "D0101b": {
+  "device_id": "D0101b",
+  "first_seen": "2025-03-10T07:00:00",
+  "linked_cards": [
+   "K0101"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.227"
+  ]
+ },
+ "D0101n": {
+  "device_id": "D0101n",
+  "first_seen": "2026-02-26T07:00:00",
+  "linked_cards": [
+   "K0101"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.138"
+  ]
+ },
+ "D0102a": {
+  "device_id": "D0102a",
+  "first_seen": "2025-01-29T13:00:00",
+  "linked_cards": [
+   "K0102"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.193"
+  ]
+ },
+ "D0102n": {
+  "device_id": "D0102n",
+  "first_seen": "2026-02-26T13:00:00",
+  "linked_cards": [
+   "K0102"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.69"
+  ]
+ },
+ "D0103a": {
+  "device_id": "D0103a",
+  "first_seen": "2025-06-06T10:00:00",
+  "linked_cards": [
+   "K0103"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.197"
+  ]
+ },
+ "D0103x": {
+  "device_id": "D0103x",
+  "first_seen": "2026-02-23T07:00:00",
+  "linked_cards": [
+   "K0103",
+   "K9861",
+   "K9517",
+   "K9911",
+   "K9214",
+   "K9607",
+   "K9213"
+  ],
+  "risk_flag": true,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.165"
+  ]
+ },
+ "D0104a": {
+  "device_id": "D0104a",
+  "first_seen": "2025-05-28T18:00:00",
+  "linked_cards": [
+   "K0104"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.88"
+  ]
+ },
+ "D0105a": {
+  "device_id": "D0105a",
+  "first_seen": "2025-10-02T09:00:00",
+  "linked_cards": [
+   "K0105"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.29"
+  ]
+ },
+ "D0105b": {
+  "device_id": "D0105b",
+  "first_seen": "2025-10-16T09:00:00",
+  "linked_cards": [
+   "K0105"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.76"
+  ]
+ },
+ "D0106a": {
+  "device_id": "D0106a",
+  "first_seen": "2025-06-12T06:00:00",
+  "linked_cards": [
+   "K0106"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.112"
+  ]
+ },
+ "D0106b": {
+  "device_id": "D0106b",
+  "first_seen": "2025-07-14T06:00:00",
+  "linked_cards": [
+   "K0106"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.41"
+  ]
+ },
+ "D0106n": {
+  "device_id": "D0106n",
+  "first_seen": "2026-02-25T06:00:00",
+  "linked_cards": [
+   "K0106"
+  ],
+  "risk_flag": false,
+  "os_family": "android",
+  "ip_history": [
+   "192.0.2.117"
+  ]
+ }
+}
